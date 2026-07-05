@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   description:
     "Ha Vy Fashion — thương hiệu thời trang xa xỉ Việt Nam, gìn giữ tinh thần thủ công trong từng thiết kế. Đặt lịch tư vấn riêng qua Zalo.",
-  metadataBase: new URL("https://havyfashion.vn"),
+  metadataBase: new URL("https://ha-vy-fashion.vercel.app"),
   openGraph: {
     title: "Ha Vy Fashion — Thời Trang Xa Xỉ",
     description:
